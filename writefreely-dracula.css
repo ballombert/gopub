@@ -1,0 +1,424 @@
+/* WriteFreely Custom CSS - Dracula Theme */
+/* A dark, elegant theme inspired by the Dracula color scheme */
+
+/* ==================== COLOR PALETTE ==================== */
+/* Background: #282a36 (dark background) */
+/* Current Line: #44475a (subtle highlighting) */
+/* Foreground: #f8f8f2 (primary text) */
+/* Comment: #6272a4 (secondary text) */
+/* Red: #ff5555 */
+/* Orange: #ffb86c */
+/* Yellow: #f1fa8c */
+/* Green: #50fa7b */
+/* Cyan: #8be9fd */
+/* Purple: #bd93f9 */
+/* Pink: #ff79c6 */
+
+/* ==================== PAGE BACKGROUND ==================== */
+body {
+    background-color: #282a36;
+    color: #f8f8f2;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+    line-height: 1.6;
+}
+
+/* ==================== LINKS ==================== */
+a {
+    color: #8be9fd;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: #bd93f9;
+}
+
+a:visited {
+    color: #8be9fd;
+}
+
+/* ==================== BLOG HEADER ==================== */
+#blog-title a {
+    color: #f8f8f2;
+    background-color: #44475a;
+    padding: 12px 16px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+#blog-title a:hover {
+    color: #bd93f9;
+    background-color: #6272a4;
+    text-decoration: none;
+}
+
+/* Blog header on post pages ONLY */
+body#post #blog-title a {
+    padding: 4px 8px;
+}
+
+/* ==================== BLOG DESCRIPTION ==================== */
+header p.description {
+    font-style: italic;
+    color: #6272a4;
+    margin-top: 8px;
+}
+
+/* ==================== NAVIGATION ==================== */
+header nav {
+    color: #6272a4;
+}
+
+header nav a {
+    color: #8be9fd;
+}
+
+header nav a:hover {
+    color: #bd93f9;
+}
+
+/* ==================== POST TITLES ==================== */
+.post-title {
+    font-weight: 600;
+    margin: 1.5em 0 0.5em 0;
+}
+
+.post-title a.u-url:link {
+    color: #8be9fd;
+    text-decoration: none;
+}
+
+.post-title a.u-url:visited {
+    color: #6272a4;
+    text-decoration: none;
+}
+
+.post-title a.u-url:hover {
+    color: #f1fa8c;
+    text-decoration: underline;
+}
+
+/* ==================== POST METADATA ==================== */
+header .post-meta {
+    color: #6272a4;
+    font-size: 0.9em;
+}
+
+header .post-meta a {
+    color: #8be9fd;
+}
+
+header .post-meta a:hover {
+    color: #bd93f9;
+}
+
+/* Hide post views for cleaner appearance */
+header nav .views {
+    display: none;
+}
+
+/* ==================== ARTICLE CONTENT ==================== */
+article {
+    color: #f8f8f2;
+}
+
+article h1,
+article h2,
+article h3,
+article h4,
+article h5,
+article h6 {
+    color: #bd93f9;
+    margin-top: 1.5em;
+    margin-bottom: 0.5em;
+    font-weight: 600;
+}
+
+article h1 {
+    font-size: 2em;
+    border-bottom: 2px solid #44475a;
+    padding-bottom: 0.5em;
+}
+
+article h2 {
+    font-size: 1.6em;
+}
+
+article h3 {
+    font-size: 1.3em;
+}
+
+/* Links inside articles */
+article a {
+    color: #8be9fd;
+    text-decoration: none;
+    border-bottom: 2px solid #bd93f9;
+    padding-bottom: 2px;
+    transition: all 0.2s ease;
+}
+
+article a:hover {
+    color: #f1fa8c;
+    background-color: #44475a;
+    border-bottom-color: #f1fa8c;
+}
+
+/* ==================== CODE BLOCKS ==================== */
+pre,
+code {
+    background-color: #44475a;
+    color: #f8f8f2;
+    border-radius: 4px;
+    font-family: "Monaco", "Courier New", "Menlo", "Ubuntu Mono", monospace;
+    font-size: 0.9em;
+}
+
+pre {
+    padding: 1em;
+    overflow-x: auto;
+    border-left: 4px solid #bd93f9;
+}
+
+code {
+    padding: 2px 6px;
+}
+
+pre code {
+    padding: 0;
+    background-color: transparent;
+    border: none;
+}
+
+/* ==================== BLOCKQUOTES ==================== */
+blockquote {
+    border-left: 4px solid #bd93f9;
+    margin-left: 0;
+    padding-left: 1em;
+    color: #6272a4;
+    font-style: italic;
+}
+
+blockquote p {
+    margin: 0.5em 0;
+}
+
+/* ==================== LISTS ==================== */
+ul,
+ol {
+    color: #f8f8f2;
+}
+
+li {
+    margin-bottom: 0.5em;
+}
+
+/* ==================== IMAGES ==================== */
+img {
+    display: block;
+    margin: 1em auto;
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    border: 1px solid #44475a;
+}
+
+/* ==================== TABLES ==================== */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 1em 0;
+}
+
+table thead {
+    background-color: #44475a;
+    color: #f8f8f2;
+}
+
+table th,
+table td {
+    border: 1px solid #6272a4;
+    padding: 0.75em;
+    text-align: left;
+}
+
+table tbody tr:nth-child(even) {
+    background-color: rgba(68, 71, 90, 0.3);
+}
+
+table tbody tr:hover {
+    background-color: rgba(189, 147, 249, 0.1);
+}
+
+/* ==================== HORIZONTAL RULE ==================== */
+hr {
+    border: none;
+    border-top: 2px solid #44475a;
+    margin: 2em 0;
+}
+
+/* ==================== "READ MORE" LINKS ==================== */
+body#collection a.read-more {
+    color: #8be9fd;
+    text-decoration: underline;
+    font-weight: 500;
+}
+
+body#collection a.read-more:hover {
+    color: #bd93f9;
+}
+
+/* ==================== WRAPPER ==================== */
+#wrapper {
+    color: #f8f8f2;
+}
+
+#wrapper section {
+    color: #f8f8f2;
+}
+
+/* ==================== ACTION BUTTONS (Edit, Delete, Pin) ==================== */
+.action {
+    color: #8be9fd;
+    text-decoration: none;
+    padding: 4px 8px;
+    margin: 0 4px;
+    transition: all 0.2s ease;
+}
+
+.action:hover {
+    color: #f1fa8c;
+    background-color: rgba(189, 147, 249, 0.2);
+    border-radius: 3px;
+}
+
+.action.delete {
+    color: #ff5555;
+}
+
+.action.delete:hover {
+    color: #ff7777;
+    background-color: rgba(255, 85, 85, 0.1);
+}
+
+.action.edit {
+    color: #50fa7b;
+}
+
+.action.edit:hover {
+    color: #69ff94;
+    background-color: rgba(80, 250, 123, 0.1);
+}
+
+.action.pin {
+    color: #ffb86c;
+}
+
+.action.pin:hover {
+    color: #ffc78d;
+    background-color: rgba(255, 184, 108, 0.1);
+}
+
+/* ==================== NAVIGATION MENU ==================== */
+#manage {
+    color: #f8f8f2;
+}
+
+#manage ul {
+    list-style: none;
+    padding: 0;
+}
+
+#manage li {
+    margin: 0;
+}
+
+#manage a {
+    color: #8be9fd;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+#manage a:hover {
+    color: #bd93f9;
+}
+
+#manage .has-submenu > a {
+    background-color: rgba(68, 71, 90, 0.5);
+    padding: 8px 12px;
+    border-radius: 4px;
+}
+
+#manage .has-submenu > a:hover {
+    background-color: rgba(189, 147, 249, 0.2);
+}
+
+#manage ul ul {
+    background-color: rgba(40, 42, 54, 0.95);
+    border: 1px solid #44475a;
+    border-radius: 4px;
+    margin-top: 4px;
+}
+
+#manage ul ul li a {
+    padding: 8px 12px;
+    display: block;
+}
+
+#manage ul ul li a:hover {
+    background-color: rgba(189, 147, 249, 0.1);
+}
+
+/* ==================== FOOTER ==================== */
+footer {
+    border-top: 1px solid #44475a;
+    margin-top: 3em;
+    padding-top: 1.5em;
+    color: #6272a4;
+    font-size: 0.9em;
+}
+
+footer a {
+    color: #8be9fd;
+}
+
+footer a:hover {
+    color: #bd93f9;
+}
+
+/* ==================== RESPONSIVE DESIGN ==================== */
+@media (max-width: 768px) {
+    article h1 {
+        font-size: 1.6em;
+    }
+
+    article h2 {
+        font-size: 1.3em;
+    }
+
+    article h3 {
+        font-size: 1.1em;
+    }
+
+    pre {
+        font-size: 0.8em;
+        padding: 0.75em;
+    }
+}
+
+/* ==================== ACCESSIBILITY ==================== */
+/* Disable header fade effect for better readability */
+body#post header {
+    -moz-opacity: 1;
+    -khtml-opacity: 1;
+    -webkit-opacity: 1;
+    opacity: 1;
+}
+
+/* High contrast focus states */
+button:focus,
+a:focus,
+input:focus {
+    outline: 2px solid #bd93f9;
+    outline-offset: 2px;
+}
